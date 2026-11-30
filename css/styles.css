@@ -596,3 +596,4 @@ main:focus { outline: none; }
   .hero-inner > .hero-story { grid-column: 1; grid-row: 3; font-size: clamp(40px, 5.6vw, 88px); max-width: 14ch; }
   .hero-inner > .hero-illu { grid-column: 2; grid-row: 3; align-self: center; width: 100%; }
 }
+.how-title { max-width: 18ch; margin-bottom: clamp(64px, 7vw, 104px); text-wrap: balance; }

@@ -8,7 +8,7 @@
 
 const i18n = {
   pt: {
-    metaTitle: "Conform.ai · Auditoria regulatória contínua em saúde",
+    metaTitle: "Conform.ai · Automação da revisão regulatória em saúde",
     metaDescription: "Agentes de IA que auditam sites e fluxos de saúde digital contra normas vigentes do CFM, ANVISA, ANS e LGPD, citando a norma e o trecho de cada apontamento.",
 
     skipLink: "Pular para o conteúdo",
@@ -29,7 +29,7 @@ const i18n = {
     navGithub: "GitHub",
 
     heroTitle: "Basta uma regra que ninguém checou a tempo, ou que ninguém sabia que existia.",
-    heroKicker: "Auditoria regulatória para HealthTechs brasileiras",
+    heroKicker: "Automação da revisão regulatória para HealthTechs",
     heroStoryA: "A melhor ideia de saúde pode morrer",
     heroStoryB: "antes de nascer.",
     gateTop: "SEM CHECAGEM: o portão aparece no fim",
@@ -42,7 +42,7 @@ const i18n = {
     gateCaption: "Mesmo caminho, mesma ideia. A diferença é quando o portão fica visível.",
     ariaGate: "Duas versões do mesmo caminho. Sem checagem, a ideia chega ao portão com as travas CFM, ANVISA, ANS e LGPD e é barrada. Com checagem, um laudo em semáforo aparece antes do portão e a ideia passa.",
     laudoTurn: "E se o portão fosse visível antes do lançamento?",
-    heroDesc: "O Conform.ai lê o que a startup já tem (páginas, termos de uso e fluxos) e mostra, antes do lançamento, onde o CFM, a ANVISA, a ANS e a LGPD podem barrar. Cada apontamento cita a norma e o trecho da página que o motivou.",
+    heroDesc: "O Conform.ai automatiza a revisão regulatória: lê a página do produto, seleciona as normas vigentes e mostra, antes do lançamento, onde o CFM, a ANVISA, a ANS e a LGPD podem barrar. Cada apontamento cita a norma e o trecho.",
     ctaGithub: "Ver o código no GitHub",
     ctaDemo: "Testar a demonstração",
     demoNote: "Na tela de login, clique em “Acessar demonstração”: conta de visitante por 1 hora. Caso sintético, sem dado real.",
@@ -95,7 +95,7 @@ const i18n = {
     painTitle: "O portão que o fundador não vê.",
     painIntro: "Entre a ideia e o paciente há um portão com quatro travas. Um software de saúde pode ser enquadrado pela ANVISA como dispositivo médico (SaMD), e essa pergunta pode chegar só quando o primeiro cliente faz.",
     painCard2Title: "Lançar rápido ou lançar conforme",
-    painCard2Desc: "Uma auditoria feita por consultoria costuma ser cara e demorada. Com o Conform.ai, a checagem acontece ainda no desenvolvimento, antes do lançamento.",
+    painCard2Desc: "Revisar norma por norma, à mão, costuma ser caro e demorado. O Conform.ai automatiza essa revisão ainda no desenvolvimento, antes do lançamento.",
     painCard3Title: "A rodada pode cair na due diligence",
     painCard3Desc: "Falhas de LGPD costumam aparecer na due diligence e podem gerar exigências, atraso ou renegociação de valor. O laudo rastreável, com norma e trecho em cada apontamento, ajuda a mostrar que o produto foi checado antes do lançamento.",
     fig2Num: "Antes do lançamento",
@@ -114,15 +114,15 @@ const i18n = {
 
 
     // Como funciona
-    howHidden: "Como funciona",
+    howHidden: "Da página ao laudo, em um fluxo automatizado.",
     step1Title: "Primeiro, lemos a página.",
     step1Desc: "O Firecrawl raspa o site e converte HTML e PDF em Markdown limpo, sem menus, scripts e estilos.",
     step2Title: "Depois, só normas vigentes.",
     step2Desc: "Um índice leve, com vigência e tags, escolhe as resoluções que se aplicam ao produto.",
     step3Title: "Então, auditoria com guardrails.",
     step3Desc: "O Google Gemini compara a evidência com as normas selecionadas. Achado sem ancoragem na norma e no trecho é descartado.",
-    step4Title: "Por fim, laudo e correção.",
-    step4Desc: "O laudo em semáforo aparece na tela da auditoria. A abertura de Pull Requests de correção pelo Devin é visão, ainda em integração.",
+    step4Title: "Por fim, o laudo.",
+    step4Desc: "O laudo em semáforo sai na tela, no mesmo fluxo. A correção por Pull Request com o Devin está em integração.",
     howOutcome: "Converter a página de HTML para Markdown reduz o texto enviado ao modelo. A economia ainda é estimada, não medida.",
 
     // Normas
@@ -159,11 +159,11 @@ const i18n = {
     road1When: "até 10/11",
     road1What: "Ingestão das normas, formulário e motor Gemini",
     road1Tag: "M1",
-    road4When: "até 27/11",
-    road4What: "Demo estável e vídeo de contingência",
+    road4When: "Entregue",
+    road4What: "Demo no ar",
     road4Tag: "M4",
     road5When: "30/11",
-    road5What: "Pitch final e submissão",
+    road5What: "Submissão final",
     road5Tag: "M5",
     road6When: "depois",
     road6What: "Orquestração autônoma da raspagem pelo manifesto de normas",
@@ -191,7 +191,7 @@ const i18n = {
   },
 
   en: {
-    metaTitle: "Conform.ai · Continuous regulatory audits for digital health",
+    metaTitle: "Conform.ai · Regulatory review automation for digital health",
     metaDescription: "AI agents that audit digital-health websites and workflows against Brazil's active CFM, ANVISA, ANS and LGPD rules, citing the rule and the passage behind every finding.",
 
     skipLink: "Skip to content",
@@ -212,7 +212,7 @@ const i18n = {
     navGithub: "GitHub",
 
     heroTitle: "All it takes is one rule nobody checked in time, or nobody even knew about.",
-    heroKicker: "Regulatory audits for Brazilian healthtechs",
+    heroKicker: "Regulatory review automation for HealthTechs",
     heroStoryA: "The best health idea can die",
     heroStoryB: "before it is born.",
     gateTop: "WITHOUT A CHECK: the gate shows up at the end",
@@ -225,7 +225,7 @@ const i18n = {
     gateCaption: "Same path, same idea. The difference is when the gate becomes visible.",
     ariaGate: "Two versions of the same path. Without a check, the idea reaches a gate with four locks, CFM, ANVISA, ANS and LGPD, and is blocked. With a check, a traffic-light report appears before the gate and the idea gets through.",
     laudoTurn: "What if the gate were visible before launch?",
-    heroDesc: "Conform.ai reads what the startup already has (pages, terms of service and workflows) and shows, before launch, where CFM, ANVISA, ANS and LGPD may block it. Every finding cites the rule and quotes the passage of the page that triggered it.",
+    heroDesc: "Conform.ai automates regulatory review: it reads the product page, selects the active rules and shows, before launch, where CFM, ANVISA, ANS and LGPD can block you. Every finding cites the rule and the passage.",
     ctaGithub: "See the code on GitHub",
     ctaDemo: "Try the demo",
     demoNote: "On the login screen, click “Acessar demonstração”: visitor account for 1 hour. Synthetic case, no real data.",
@@ -276,7 +276,7 @@ const i18n = {
     painTitle: "The gate founders can't see.",
     painIntro: "Between the idea and the patient there is a gate with four locks. Health software can be classified by ANVISA as a medical device (SaMD), and that question may only arrive when the first customer asks it.",
     painCard2Title: "Ship fast or ship compliant",
-    painCard2Desc: "An audit done by a consultancy tends to be expensive and slow. With Conform.ai, the check happens during development, before launch.",
+    painCard2Desc: "Reviewing rule by rule, by hand, is usually costly and slow. Conform.ai automates that review during development, before launch.",
     painCard3Title: "The round can fall apart in due diligence",
     painCard3Desc: "LGPD gaps tend to surface in due diligence and can lead to requirements, delays or a renegotiated valuation. The traceable report, with the rule and the passage behind every finding, helps show the product was checked before launch.",
     fig2Num: "Before launch",
@@ -294,15 +294,15 @@ const i18n = {
     member3Bio: "Software engineer and systems architect. Leads tech governance, the platform, the monorepo, API integrations and infrastructure.",
 
 
-    howHidden: "How it works",
+    howHidden: "From page to report, in one automated flow.",
     step1Title: "First, we read the page.",
     step1Desc: "Firecrawl scrapes the site and turns HTML and PDF into clean Markdown, without menus, scripts or styling.",
     step2Title: "Then, active rules only.",
     step2Desc: "A lightweight index, with status and tags, picks the resolutions that apply to the product.",
     step3Title: "Next, an audit with guardrails.",
     step3Desc: "Google Gemini compares the evidence with the selected rules. A finding not anchored in the rule and the passage is discarded.",
-    step4Title: "Finally, report and fix.",
-    step4Desc: "The traffic-light report appears on the audit screen. Fix pull requests opened by Devin are a vision, still being integrated.",
+    step4Title: "Finally, the report.",
+    step4Desc: "The traffic-light report appears on screen, in the same flow. Fix Pull Requests through Devin are still being integrated.",
     howOutcome: "Converting the page from HTML to Markdown reduces the text sent to the model. The saving is still estimated, not measured.",
 
     normsLead: "Rules being mapped:",
@@ -336,11 +336,11 @@ const i18n = {
     road1When: "by Nov 10",
     road1What: "Rule ingestion, input form and Gemini engine",
     road1Tag: "M1",
-    road4When: "by Nov 27",
-    road4What: "Stable demo and backup video",
+    road4When: "Delivered",
+    road4What: "Live demo",
     road4Tag: "M4",
     road5When: "Nov 30",
-    road5What: "Final pitch and submission",
+    road5What: "Final submission",
     road5Tag: "M5",
     road6When: "later",
     road6What: "Autonomous scraping driven by the rules manifest",
