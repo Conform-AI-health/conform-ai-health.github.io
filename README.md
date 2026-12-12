@@ -10,7 +10,7 @@ Página estática em HTML, CSS e JavaScript puro, sem build e sem dependências.
 
 1. **Hero:** o nome Conform.ai em escala de pôster, com o ponto do nome funcionando como semáforo sincronizado ao laudo de exemplo.
 2. **Faixa do Item 6.9:** somente casos sintéticos e normas públicas, sem nenhum dado de paciente.
-3. **Laudo vivo:** três casos sintéticos (CFM 2.336/2023 Art. 11, 2.314/2022 Art. 3º, 2.299/2021 Art. 2º), cada um com norma, artigo, evidência e ação recomendada, mais a barra de tokens.
+3. **Laudo vivo:** três casos sintéticos (CFM 2.336/2023 Art. 11, 2.314/2022 Art. 3º, LGPD Art. 11), cada um com norma, artigo, evidência e ação recomendada, mais a barra de tokens.
 4. **O problema:** dor contada pelo fundador de uma HealthTech em pré-lançamento ou MVP, em três partes: incerteza regulatória invisível, time-to-market vs. conformidade e due diligence.
 5. **Como funciona:** quatro etapas (Firecrawl, catálogo de normas vigentes, Gemini com guardrails, laudo via Resend; Devin em integração).
 6. **Normas mapeadas**, **Negócio** (Service-as-a-Software), **Equipe** e **Fechamento**.

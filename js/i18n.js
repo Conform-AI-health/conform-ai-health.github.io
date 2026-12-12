@@ -80,10 +80,10 @@ const i18n = {
     warnEvidence: "O fluxo de teleconsulta abre a sala de atendimento sem registrar o aceite do TCLE.",
     warnAction: "Exigir o aceite do TCLE antes de iniciar a teleconsulta e registrá-lo no prontuário.",
 
-    compNorm: "Resolução CFM nº 2.299/2021 · Prescrição e documentos digitais",
-    compArticle: "Art. 2º: requisitos de assinatura eletrônica em prescrições.",
-    compEvidence: "Prescrição assinada com certificado ICP-Brasil, com nome, CRM e UF do médico emissor.",
-    compAction: "Nenhuma ação necessária. O fluxo de prescrição atende ao requisito.",
+    compNorm: "LGPD, Art. 11 · Dados sensíveis de saúde",
+    compArticle: "Art. 11, I: consentimento específico e destacado para tratar dado sensível.",
+    compEvidence: "O cadastro pede consentimento específico e destacado para os dados de saúde, com a finalidade, antes do envio.",
+    compAction: "Nenhuma ação necessária. O fluxo de consentimento atende ao requisito.",
 
 
     // Problema
@@ -122,19 +122,20 @@ const i18n = {
     step3Title: "Então, auditoria com guardrails.",
     step3Desc: "Modelos de IA comparam a evidência com as normas selecionadas. Achado sem ancoragem na norma e no trecho é descartado.",
     step4Title: "Por fim, o laudo.",
-    step4Desc: "O laudo em semáforo sai na tela, no mesmo fluxo. A correção por Pull Request com o Devin está em integração.",
+    step4Desc: "A IA entrega um laudo preliminar em semáforo, mas a decisão final passa por revisão humana. Os erros encontrados poderão ser corrigidos por Pull Request, com a integração do Devin.",
     howOutcome: "Converter a página de HTML para Markdown reduz o texto enviado ao modelo.",
 
     // Normas
-    normsLead: "Normas do projeto:",
+    normsLead: "No catálogo:",
+    normsRefLead: "Referências do projeto:",
     normsRevoked: "(marcada como revogada no catálogo)",
     normsNote: "Temas do projeto: publicidade, ética médica, telemedicina, prontuário, prescrição, dados sensíveis, planos de saúde e propaganda de medicamentos. A cobertura do catálogo ainda está em construção.",
 
     // Negócio
-    bizBefore: "Economia de",
+    bizBefore: "Economia estimada de",
     bizFigure: "R$ 80–160 mil",
     bizAfter: "por ano.",
-    bizDesc: "Estimativa da metodologia do projeto para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, com validação humana. Todo laudo nasce pendente de revisão, e uma auditoria e governança de IA próprias, criadas pela equipe, estruturam o fluxo. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês, valor a ser validado nas próximas etapas.",
+    bizDesc: "Hipótese do nosso projeto, ainda em validação, para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, com validação humana. Todo laudo nasce pendente de revisão, e uma auditoria e governança de IA próprias, criadas pela equipe, estruturam o fluxo. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês, valor a ser validado nas próximas etapas.",
     bizCol1Title: "Para quem",
     bizC1Item1: "Primeiro: HealthTechs em pré-lançamento ou MVP (fundadores, CTOs e Diretores Técnicos)",
     bizC1Item2: "Clínicas e consultórios com presença digital",
@@ -183,7 +184,7 @@ const i18n = {
     govQ3: "Dados protegidos",
     govA3: "Sem dados de pacientes. Material das participantes não treina modelos. Retenção de 90 dias.",
     govQ4: "Mudou, valida de novo",
-    govA4: "Mudança em modelo, prompt ou catálogo suspende o piloto até nova validação em 16 casos sintéticos.",
+    govA4: "Mudança em modelo, prompt ou catálogo suspende o piloto até nova validação com casos sintéticos.",
     govQ5: "Riscos e incidentes",
     govA5: "Registro central, reunião semanal e suspensão imediata por qualquer líder.",
     govQ6: "Decisão conjunta",
@@ -271,10 +272,10 @@ const i18n = {
     warnEvidence: "The teleconsultation flow opens the visit room without recording the patient's informed consent.",
     warnAction: "Require informed consent before the teleconsultation starts and store it in the medical record.",
 
-    compNorm: "CFM Resolution No. 2,299/2021 · Digital prescriptions and documents",
-    compArticle: "Art. 2: electronic signature requirements for prescriptions.",
-    compEvidence: "Prescription signed with an ICP-Brasil certificate, showing the prescriber's name, CRM number and state.",
-    compAction: "No action needed. The prescription flow meets the requirement.",
+    compNorm: "LGPD (Brazilian data law), Art. 11 · Sensitive health data",
+    compArticle: "Art. 11, I: specific and highlighted consent to process sensitive data.",
+    compEvidence: "Sign-up asks for specific and highlighted consent for health data, stating the purpose, before submission.",
+    compAction: "No action needed. The consent flow meets the requirement.",
 
 
     heroIlluAlt: "Illustration: a founder presents an audit screen with five items marked red, amber and green.",
@@ -311,17 +312,18 @@ const i18n = {
     step3Title: "Next, an audit with guardrails.",
     step3Desc: "AI models compare the evidence with the selected rules. A finding not anchored in the rule and the passage is discarded.",
     step4Title: "Finally, the report.",
-    step4Desc: "The traffic-light report appears on screen, in the same flow. Fix Pull Requests through Devin are still being integrated.",
+    step4Desc: "The AI delivers a preliminary traffic-light report, but the final decision goes through human review. The issues found can later be fixed through pull requests, with the Devin integration.",
     howOutcome: "Converting the page from HTML to Markdown reduces the text sent to the model.",
 
-    normsLead: "Project rules:",
+    normsLead: "In the catalog:",
+    normsRefLead: "Project references:",
     normsRevoked: "(marked as repealed in the catalog)",
     normsNote: "Project topics: advertising, medical ethics, telemedicine, medical records, prescriptions, sensitive data, health plans and drug advertising. Catalog coverage is still under construction.",
 
-    bizBefore: "Savings of",
+    bizBefore: "Estimated savings of",
     bizFigure: "R$ 80–160k",
     bizAfter: "a year.",
-    bizDesc: "Estimate from the project methodology for a small or mid-sized healthtech. Service-as-a-Software, following Sequoia Capital's thesis: we deliver the finished compliance work, with human validation. Every report starts as pending review, and our own AI audit and governance layer, built by the team, structures the flow. Savings come from replacing manual monitoring (R$ 8k to R$ 15k a month) with a plan of R$ 490 to R$ 1,490 a month, a price still to be validated in the next stages.",
+    bizDesc: "A hypothesis of our project, still being validated, for a small or mid-sized healthtech. Service-as-a-Software, following Sequoia Capital's thesis: we deliver the finished compliance work, with human validation. Every report starts as pending review, and our own AI audit and governance layer, built by the team, structures the flow. Savings come from replacing manual monitoring (R$ 8k to R$ 15k a month) with a plan of R$ 490 to R$ 1,490 a month, a price still to be validated in the next stages.",
     bizCol1Title: "Who it is for",
     bizC1Item1: "First: pre-launch and MVP healthtechs (founders, CTOs and Technical Directors)",
     bizC1Item2: "Clinics and medical practices with an online presence",
@@ -367,7 +369,7 @@ const i18n = {
     govQ3: "Protected data",
     govA3: "No patient data. Participant material does not train models. 90-day retention.",
     govQ4: "Changed means revalidated",
-    govA4: "A change in model, prompt or catalog pauses the pilot until it passes 16 synthetic cases again.",
+    govA4: "A change in model, prompt or catalog pauses the pilot until it passes synthetic test cases again.",
     govQ5: "Risks and incidents",
     govA5: "A central log, a weekly meeting and immediate suspension by any lead.",
     govQ6: "Joint decision",
