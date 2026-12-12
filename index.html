@@ -7,9 +7,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <title>Conform.ai · Automação da revisão regulatória em saúde</title>
-  <meta name="description" content="Agentes de IA que auditam sites e fluxos de saúde digital contra normas vigentes do CFM, ANVISA, ANS e LGPD, citando a norma e o trecho de cada apontamento.">
-  <meta name="author" content="Augusto Linhares, Mirella Batista Cruz, Frederico Da Silva">
+  <meta name="description" content="Agentes de IA que auditam páginas de saúde digital contra normas vigentes do CFM, ANVISA, ANS e LGPD, citando a norma e o trecho de cada apontamento.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Augusto Linhares, Mirella Batista Cruz, Frederico Da Silva, Rafael Leão">
   <meta name="theme-color" content="#0b1329">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Guia para agentes de IA">
   <link rel="canonical" href="https://conform-ai-health.github.io/">
 
   <meta property="og:type" content="website">
@@ -44,15 +46,87 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "subjectOf": {"@type": "CreativeWork", "name": "Guia para agentes de IA", "url": "https://conform-ai-health.github.io/llms.txt", "encodingFormat": "text/plain"},
     "name": "Conform.ai",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "url": "https://conform-ai-health.github.io/",
-    "description": "Auditoria regulatória contínua com agentes de IA para a saúde digital (CFM, ANVISA, ANS, LGPD).",
+    "description": "Revisão de páginas de saúde digital com agentes de IA contra normas do CFM, ANVISA, ANS e LGPD, com laudo pendente de revisão humana.",
     "inLanguage": ["pt-BR", "en"],
     "license": "https://opensource.org/licenses/MIT",
-    "codeRepository": "https://github.com/Conform-AI-health/conform-ai-health"
+    "codeRepository": "https://github.com/Conform-AI-health/conform-ai-health",
+    "author": [{"@type": "Person", "name": "Augusto Linhares"}, {"@type": "Person", "name": "Mirella Batista Cruz"}, {"@type": "Person", "name": "Frederico Da Silva"}, {"@type": "Person", "name": "Rafael Leão"}],
+    "featureList": ["Leitura de páginas de saúde digital", "Seleção de normas vigentes no catálogo", "Auditoria com guardrails", "Laudo em semáforo com norma e trecho", "Revisão humana do laudo"]
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Conform.ai",
+  "url": "https://conform-ai-health.github.io/",
+  "logo": "https://conform-ai-health.github.io/img/icon-192.png",
+  "sameAs": [
+    "https://github.com/Conform-AI-health"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é o Conform.ai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Um protótipo que revisa páginas de saúde digital contra normas e gera um laudo com a norma e o trecho."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Para quem é?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HealthTechs antes do lançamento. Também clínicas e consultórios com presença digital."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lê a página, seleciona as normas vigentes, audita com guardrails e gera o laudo em semáforo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe validação humana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Todo laudo nasce pendente de revisão humana. Ele não substitui parecer jurídico."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como testar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na demonstração, clique em “Acessar demonstração”: conta de visitante por 1 hora, com caso sintético."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais normas são cobertas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Um catálogo inicial de normas do CFM, da ANVISA, da ANS e da LGPD, ainda em construção."
+      }
+    }
+  ]
+}
   </script>
 
   <script src="js/i18n.js" defer></script>
@@ -81,7 +155,7 @@
           <button type="button" id="lang-pt" class="lang-btn active" aria-pressed="true" lang="pt-BR">PT</button>
           <button type="button" id="lang-en" class="lang-btn" aria-pressed="false" lang="en">EN</button>
         </div>
-        <a href="http://ec2-3-150-139-15.us-east-2.compute.amazonaws.com:3000/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-demo btn-nav nav-demo" data-i18n="ctaDemo">Testar a demonstração</a>
+        <a href="https://d1sq9c0vjiw71l.cloudfront.net/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-demo btn-nav nav-demo" data-i18n="ctaDemo">Testar a demonstração</a>
         <a href="https://github.com/Conform-AI-health/conform-ai-health" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-nav" aria-label="Abrir o repositório no GitHub" data-i18n-aria="ariaGithub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
           <span class="btn-nav-label" data-i18n="navGithub">GitHub</span>
@@ -102,7 +176,7 @@
         <li><a href="#equipe" data-i18n="navTeam">Equipe</a></li>
         <li><a href="https://github.com/Conform-AI-health/conform-ai-health" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">Repositório no GitHub</a></li>
         <li class="mobile-demo">
-          <a href="http://ec2-3-150-139-15.us-east-2.compute.amazonaws.com:3000/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-demo" aria-describedby="demo-note-menu" data-i18n="ctaDemo">Testar a demonstração</a>
+          <a href="https://d1sq9c0vjiw71l.cloudfront.net/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-demo" aria-describedby="demo-note-menu" data-i18n="ctaDemo">Testar a demonstração</a>
           <p class="demo-note" id="demo-note-menu" data-i18n="demoNote">Na tela de login, clique em “Acessar demonstração”: conta de visitante por 1 hora. Caso sintético, sem dado real.</p>
         </li>
       </ul>
@@ -120,12 +194,12 @@
         <p class="hero-kicker hero-enter" data-i18n="heroKicker">Automação da revisão regulatória para HealthTechs</p>
         <h1 class="hero-story hero-enter"><span data-i18n="heroStoryA">A melhor ideia de saúde pode morrer</span> <span class="hero-story-hot" data-i18n="heroStoryB">antes de nascer.</span></h1>
         <p class="hero-title hero-enter" data-i18n="heroTitle">Basta uma regra que ninguém checou a tempo, ou que ninguém sabia que existia.</p>
-        <figure class="hero-illu hero-enter"><img src="img/ilu-hero.webp" width="1100" height="660" alt="" data-i18n-alt="heroIlluAlt" fetchpriority="low"></figure>
+        <figure class="hero-illu hero-enter"><img src="img/ilu-hero.webp" width="1100" height="660" alt="Ilustração: um fundador apresenta uma tela de auditoria com cinco itens marcados em vermelho, amarelo e verde." data-i18n-alt="heroIlluAlt" fetchpriority="low"></figure>
         <div class="hero-foot hero-enter">
           <p class="hero-desc" data-i18n="heroDesc">O Conform.ai automatiza a revisão regulatória: lê a página do produto, seleciona as normas vigentes e mostra, antes do lançamento, onde o CFM, a ANVISA, a ANS e a LGPD podem barrar. Cada apontamento cita a norma e o trecho.</p>
           <div class="hero-actions">
             <div class="demo-cta">
-              <a href="http://ec2-3-150-139-15.us-east-2.compute.amazonaws.com:3000/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-demo" aria-describedby="demo-note-hero" data-i18n="ctaDemo">Testar a demonstração</a>
+              <a href="https://d1sq9c0vjiw71l.cloudfront.net/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-demo" aria-describedby="demo-note-hero" data-i18n="ctaDemo">Testar a demonstração</a>
               <p class="demo-note" id="demo-note-hero" data-i18n="demoNote">Na tela de login, clique em “Acessar demonstração”: conta de visitante por 1 hora. Caso sintético, sem dado real.</p>
             </div>
             <a href="https://github.com/Conform-AI-health/conform-ai-health" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-secondary" data-i18n="ctaGithub">Ver o código no GitHub</a>
@@ -140,7 +214,7 @@
     <section id="problema" class="section problem">
       <div class="wrap">
         <div class="problem-axis">
-          <figure class="problem-mock"><img src="img/ilu-portao.webp" width="720" height="804" alt="" data-i18n-alt="mockAlt1" loading="lazy"></figure>
+          <figure class="problem-mock"><img src="img/ilu-portao.webp" width="720" height="804" alt="Ilustração: um fundador diante de uma porta trancada por três cadeados, um vermelho, um amarelo e um cinza, com um mercado visível do outro lado." data-i18n-alt="mockAlt1" loading="lazy"></figure>
           <h2 class="h-display reveal" data-i18n="painTitle">O portão que o fundador não vê.</h2>
           <p class="lead reveal" data-i18n="painIntro">Entre a ideia e o paciente há um portão com quatro travas. Um software de saúde pode ser enquadrado pela ANVISA como dispositivo médico (SaMD), e essa pergunta pode chegar só quando o primeiro cliente faz.</p>
         </div>
@@ -197,7 +271,7 @@
 
 
         <div class="problem-row reveal">
-          <figure class="problem-mock"><img src="img/ilu-checagem.webp" width="720" height="799" alt="" data-i18n-alt="mockAlt2" loading="lazy"></figure>
+          <figure class="problem-mock"><img src="img/ilu-checagem.webp" width="720" height="799" alt="Ilustração: um fundador segurando uma prancheta com três itens em verde, amarelo e vermelho, e uma lupa sobre o item vermelho." data-i18n-alt="mockAlt2" loading="lazy"></figure>
           <div class="problem-text">
             <h3 class="h-row" data-i18n="painCard2Title">Lançar rápido ou lançar conforme</h3>
             <p data-i18n="painCard2Desc">Revisar norma por norma, à mão, costuma ser caro e demorado. O Conform.ai automatiza essa revisão ainda no desenvolvimento, antes do lançamento.</p>
@@ -206,10 +280,10 @@
         </div>
 
         <div class="problem-row reveal">
-          <figure class="problem-mock"><img src="img/ilu-rodada.webp" width="720" height="548" alt="" data-i18n-alt="mockAlt3" loading="lazy"></figure>
+          <figure class="problem-mock"><img src="img/ilu-rodada.webp" width="720" height="548" alt="Ilustração: o fundador entrega ao investidor uma folha com um trecho marcado em vermelho e um aviso, durante a rodada." data-i18n-alt="mockAlt3" loading="lazy"></figure>
           <div class="problem-text">
-            <h3 class="h-row" data-i18n="painCard3Title">A rodada pode cair na due diligence</h3>
-            <p data-i18n="painCard3Desc">Falhas de LGPD costumam aparecer na due diligence e podem gerar exigências, atraso ou renegociação de valor. O laudo rastreável, com norma e trecho em cada apontamento, ajuda a mostrar que o produto foi checado antes do lançamento.</p>
+            <h3 class="h-row" data-i18n="painCard3Title">Evidência pronta para a due diligence</h3>
+            <p data-i18n="painCard3Desc">O laudo rastreável, com norma e trecho em cada apontamento, ajuda a mostrar que o produto foi checado antes do lançamento.</p>
           </div>
           <p class="problem-figure"><span class="fig-num" data-i18n="fig3Num">Due diligence</span><span class="fig-cap" data-i18n="fig3Cap">laudo auditável como evidência para investidores.</span></p>
         </div>
@@ -270,10 +344,10 @@
     <section id="normas" class="section norms">
       <div class="wrap">
         <p class="norms-sentence reveal">
-          <span class="norms-lead" data-i18n="normsLead">Normas em mapeamento:</span>
+          <span class="norms-lead" data-i18n="normsLead">Normas do projeto:</span>
           <span class="norm">Resolução CFM 2.336/2023</span>, <span class="norm">CFM 2.217/2018</span>, <span class="norm">CFM 2.314/2022</span>, <span class="norm">CFM 2.299/2021</span>, <span class="norm">CFM 1.821/2007</span>, <span class="norm">LGPD Art. 11</span>, <span class="norm">ANS RN 509/2022</span>, <span class="norm">ANVISA RDC 727/2022</span> e <span class="norm norm-revoked"><s>CFM 1.974/2011</s></span> <span class="norms-revoked-note" data-i18n="normsRevoked">(marcada como revogada no catálogo)</span>.
         </p>
-        <p class="norms-note reveal" data-i18n="normsNote">Temas em mapeamento: publicidade, ética médica, telemedicina, prontuário, prescrição, dados sensíveis, planos de saúde e propaganda de medicamentos. A cobertura ainda está em construção.</p>
+        <p class="norms-note reveal" data-i18n="normsNote">Temas do projeto: publicidade, ética médica, telemedicina, prontuário, prescrição, dados sensíveis, planos de saúde e propaganda de medicamentos. A cobertura do catálogo ainda está em construção.</p>
       </div>
     </section>
 
@@ -285,7 +359,7 @@
           <span class="biz-figure" data-i18n="bizFigure">R$ 80–160 mil</span>
           <span data-i18n="bizAfter">por ano.</span>
         </h2>
-        <p class="biz-desc reveal" data-i18n="bizDesc">Estimativa da metodologia do projeto para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, não uma ferramenta que ainda exige advogados para operar. A decisão final fica com o médico ou o CTO. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês.</p>
+        <p class="biz-desc reveal" data-i18n="bizDesc">Estimativa da metodologia do projeto para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, com validação humana. Todo laudo nasce pendente de revisão, e uma auditoria e governança de IA próprias, criadas pela equipe, estruturam o fluxo. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês, valor a ser validado nas próximas etapas.</p>
         <div class="biz-cols reveal">
           <div>
             <h3 class="biz-col-title" data-i18n="bizCol1Title">Para quem</h3>
@@ -299,7 +373,7 @@
           <div>
             <h3 class="biz-col-title" data-i18n="bizCol2Title">O que entregamos</h3>
             <ul>
-              <li data-i18n="bizC2Item1">Diagnóstico antes do lançamento, com meta de 15 minutos</li>
+              <li data-i18n="bizC2Item1">Diagnóstico antes do lançamento</li>
               <li data-i18n="bizC2Item2">Norma vigente e trecho da página em cada apontamento</li>
               <li><span data-i18n="bizC2Item3">Correção por Pull Request para aprovação humana (em integração)</span> <span class="plan-tag" data-i18n="tagVision">Visão</span></li>
               <li><span data-i18n="bizC2Item4">Alertas executivos quando uma norma nova sai</span> <span class="plan-tag" data-i18n="tagVision">Visão</span></li>
@@ -318,23 +392,32 @@
       </div>
     </section>
 
-    <!-- Roadmap: frase e tabela à direita -->
-    <section id="roadmap" class="section road">
+    <section id="governanca" class="section faq">
       <div class="wrap">
-        <h2 class="h-display road-title reveal" data-i18n="roadTitle">Do protótipo à governança autônoma.</h2>
-        <div class="road-grid">
-          <p class="road-label" data-i18n="roadLabel">Marcos</p>
-          <table class="road-table reveal">
-            <tbody>
-              <tr><td data-i18n="road1When">até 10/11</td><td data-i18n="road1What">Ingestão das normas, formulário e motor de IA</td><td data-i18n="road1Tag">M1</td></tr>
-              <tr class="group-end"><td data-i18n="road4When">Entregue</td><td data-i18n="road4What">Demo no ar</td><td data-i18n="road4Tag">M4</td></tr>
-              <tr><td data-i18n="road5When">30/11</td><td data-i18n="road5What">Submissão final</td><td data-i18n="road5Tag">M5</td></tr>
-              <tr class="group-start"><td data-i18n="road6When">depois</td><td data-i18n="road6What">Orquestração autônoma da raspagem pelo manifesto de normas</td><td data-i18n="road6Tag">Fase 2</td></tr>
-              <tr><td data-i18n="road7When">depois</td><td data-i18n="road7What">ANVISA (SaMD, RDC 657), ANS, Ministério da Saúde, FDA e EMA</td><td data-i18n="road7Tag">Expansão</td></tr>
-              <tr><td data-i18n="road8When">depois</td><td data-i18n="road8What">Pull Requests de correção pelo Devin, para aprovação humana</td><td data-i18n="road8Tag">Visão</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <h2 class="h-display reveal" data-i18n="govTitle">Governança do piloto.</h2>
+        <p class="lead team-lead reveal" data-i18n="govLead">Plano proposto para o piloto com 5 a 10 HealthTechs. Ainda não está em operação.</p>
+        <dl class="faq-list">
+          <div><dt data-i18n="govQ1">A IA não decide</dt><dd data-i18n="govA1">Ela gera um laudo preliminar. A conclusão é humana.</dd></div>
+          <div><dt data-i18n="govQ2">Revisão de 100% dos laudos</dt><dd data-i18n="govA2">No piloto, a Clinical Lead revisa cada laudo antes da entrega à HealthTech.</dd></div>
+          <div><dt data-i18n="govQ3">Dados protegidos</dt><dd data-i18n="govA3">Sem dados de pacientes. Material das participantes não treina modelos. Retenção de 90 dias.</dd></div>
+          <div><dt data-i18n="govQ4">Mudou, valida de novo</dt><dd data-i18n="govA4">Mudança em modelo, prompt ou catálogo suspende o piloto até nova validação em 16 casos sintéticos.</dd></div>
+          <div><dt data-i18n="govQ5">Riscos e incidentes</dt><dd data-i18n="govA5">Registro central, reunião semanal e suspensão imediata por qualquer líder.</dd></div>
+          <div><dt data-i18n="govQ6">Decisão conjunta</dt><dd data-i18n="govA6">A equipe decide em conjunto iniciar, continuar, expandir ou encerrar o piloto.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="perguntas" class="section faq">
+      <div class="wrap">
+        <h2 class="h-display reveal" data-i18n="faqTitle">Perguntas frequentes.</h2>
+        <dl class="faq-list">
+          <div><dt data-i18n="faqQ1">O que é o Conform.ai?</dt><dd data-i18n="faqA1">Um protótipo que revisa páginas de saúde digital contra normas e gera um laudo com a norma e o trecho.</dd></div>
+          <div><dt data-i18n="faqQ2">Para quem é?</dt><dd data-i18n="faqA2">HealthTechs antes do lançamento. Também clínicas e consultórios com presença digital.</dd></div>
+          <div><dt data-i18n="faqQ3">Como funciona?</dt><dd data-i18n="faqA3">Lê a página, seleciona as normas vigentes, audita com guardrails e gera o laudo em semáforo.</dd></div>
+          <div><dt data-i18n="faqQ4">Existe validação humana?</dt><dd data-i18n="faqA4">Sim. Todo laudo nasce pendente de revisão humana. Ele não substitui parecer jurídico.</dd></div>
+          <div><dt data-i18n="faqQ5">Como testar?</dt><dd data-i18n="faqA5">Na demonstração, clique em “Acessar demonstração”: conta de visitante por 1 hora, com caso sintético.</dd></div>
+          <div><dt data-i18n="faqQ6">Quais normas são cobertas?</dt><dd data-i18n="faqA6">Um catálogo inicial de normas do CFM, da ANVISA, da ANS e da LGPD, ainda em construção.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -342,15 +425,15 @@
     <section id="equipe" class="section team">
       <div class="wrap">
         <h2 class="h-display reveal" data-i18n="teamTitle">Quem está construindo.</h2>
-        <p class="lead team-lead reveal" data-i18n="teamSubtitle">Dois médicos e um engenheiro de software.</p>
+        <p class="lead team-lead reveal" data-i18n="teamSubtitle">Três médicos e um engenheiro de software.</p>
         <ul class="members">
           <li class="member reveal">
             <!-- Foto: salve img/team/augusto.jpg (quadrada, ~320px) e troque o <span> abaixo por
-                 <img src="img/team/augusto.jpg" width="160" height="160" alt="" loading="lazy"> -->
-            <div class="member-photo"><img src="img/team/augusto.jpg" width="160" height="160" alt="" loading="lazy"></div>
+                 <img src="img/team/augusto.jpg" width="160" height="160" alt="Foto de Augusto Linhares" loading="lazy"> -->
+            <div class="member-photo"><img src="img/team/augusto.jpg" width="160" height="160" alt="Foto de Augusto Linhares" loading="lazy"></div>
             <h3 class="member-name">Augusto Linhares</h3>
-            <p class="member-role" data-i18n="member1Role">PMO · Dados, LGPD e produto · Pitch</p>
-            <p class="member-bio" data-i18n="member1Bio">Médico e desenvolvedor. Conduz a gestão do projeto, a governança de dados, LGPD e produto, a curadoria e indexação das normas do CFM, a modelagem financeira, a análise de custo-benefício e o pitch.</p>
+            <p class="member-role" data-i18n="member1Role">Product Owner e PMO</p>
+            <p class="member-bio" data-i18n="member1Bio">Médico e desenvolvedor. Define estratégia e prioridades do produto, coordena as entregas, organiza o piloto e documenta as decisões.</p>
             <!-- Links: preencha o href (LinkedIn e GitHub). Link vazio fica oculto automaticamente. -->
             <ul class="member-links">
               <li><a href="https://www.linkedin.com/in/mdaugustolinhares/" data-member-link target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Augusto Linhares" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
@@ -359,11 +442,11 @@
           </li>
           <li class="member reveal">
             <!-- Foto: salve img/team/mirella.jpg (quadrada, ~320px) e troque o <span> abaixo por
-                 <img src="img/team/mirella.jpg" width="160" height="160" alt="" loading="lazy"> -->
-            <div class="member-photo"><img src="img/team/mirella.jpg" width="160" height="160" alt="" loading="lazy"></div>
+                 <img src="img/team/mirella.jpg" width="160" height="160" alt="Foto de Mirella Batista Cruz" loading="lazy"> -->
+            <div class="member-photo"><img src="img/team/mirella.jpg" width="160" height="160" alt="Foto de Mirella Batista Cruz" loading="lazy"></div>
             <h3 class="member-name">Mirella Batista Cruz</h3>
-            <p class="member-role" data-i18n="member2Role">Product Owner · Governança clínica</p>
-            <p class="member-bio" data-i18n="member2Bio">Médica. Responde pela governança clínica, mapeia as jornadas regulatórias e escreve os casos clínicos sintéticos, os requisitos e os critérios de aceite.</p>
+            <p class="member-role" data-i18n="member2Role">Clinical Lead</p>
+            <p class="member-bio" data-i18n="member2Bio">Médica. Define os critérios regulatórios e os limites de uso, faz a validação especializada e a aprovação clínica e regulatória dos laudos.</p>
             <!-- Links: preencha o href (LinkedIn e GitHub). Link vazio fica oculto automaticamente. -->
             <ul class="member-links">
               <li><a href="https://www.linkedin.com/in/mirella-batista-cruz-/" data-member-link target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Mirella Batista Cruz" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
@@ -372,15 +455,24 @@
           </li>
           <li class="member reveal">
             <!-- Foto: salve img/team/frederico.jpg (quadrada, ~320px) e troque o <span> abaixo por
-                 <img src="img/team/frederico.jpg" width="160" height="160" alt="" loading="lazy"> -->
-            <div class="member-photo"><img src="img/team/frederico.jpg" width="160" height="160" alt="" loading="lazy"></div>
+                 <img src="img/team/frederico.jpg" width="160" height="160" alt="Foto de Frederico Da Silva" loading="lazy"> -->
+            <div class="member-photo"><img src="img/team/frederico.jpg" width="160" height="160" alt="Foto de Frederico Da Silva" loading="lazy"></div>
             <h3 class="member-name">Frederico Da Silva</h3>
-            <p class="member-role" data-i18n="member3Role">CTO · Governança tech</p>
-            <p class="member-bio" data-i18n="member3Bio">Engenheiro de software e arquiteto de sistemas. Responde pela governança tech e lidera a plataforma, o monorepo, as integrações de API e a infraestrutura.</p>
+            <p class="member-role" data-i18n="member3Role">CTO</p>
+            <p class="member-bio" data-i18n="member3Bio">Engenheiro de software. Responde pela arquitetura, segurança, acessos, funcionamento técnico, versionamento e correções.</p>
             <!-- Links: preencha o href (LinkedIn e GitHub). Link vazio fica oculto automaticamente. -->
             <ul class="member-links">
               <li><a href="https://www.linkedin.com/in/03fred/" data-member-link target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Frederico Da Silva" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
               <li><a href="" data-member-link target="_blank" rel="noopener noreferrer" aria-label="GitHub de Frederico Da Silva" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span>GitHub</span></a></li>
+            </ul>
+          </li>
+          <li class="member reveal">
+            <div class="member-photo"><img src="img/team/rafael.jpg" width="160" height="160" alt="Foto de Rafael Leão" loading="lazy"></div>
+            <h3 class="member-name">Rafael Leão</h3>
+            <p class="member-role" data-i18n="member4Role">Governança, riscos e ROI</p>
+            <p class="member-bio" data-i18n="member4Bio">Médico. Cuida do registro de riscos, dos controles, dos indicadores e acompanha as condições de homologação.</p>
+            <ul class="member-links">
+              <li><a href="https://www.linkedin.com/in/rafaelleaomed/" data-member-link target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Rafael Leão" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
             </ul>
           </li>
         </ul>
@@ -395,7 +487,7 @@
           <p data-i18n="ctaDesc">O código, os testes de guardrail e o catálogo de normas estão abertos no GitHub.</p>
           <div class="cta-actions">
             <div class="demo-cta">
-              <a href="http://ec2-3-150-139-15.us-east-2.compute.amazonaws.com:3000/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-demo" aria-describedby="demo-note-cta" data-i18n="ctaDemo">Testar a demonstração</a>
+              <a href="https://d1sq9c0vjiw71l.cloudfront.net/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-demo" aria-describedby="demo-note-cta" data-i18n="ctaDemo">Testar a demonstração</a>
               <p class="demo-note" id="demo-note-cta" data-i18n="demoNote">Na tela de login, clique em “Acessar demonstração”: conta de visitante por 1 hora. Caso sintético, sem dado real.</p>
             </div>
             <a href="https://github.com/Conform-AI-health/conform-ai-health" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-secondary" data-i18n="ctaGithub">Ver o código no GitHub</a>
