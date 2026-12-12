@@ -13,7 +13,7 @@ Página estática em HTML, CSS e JavaScript puro, sem build e sem dependências.
 3. **Laudo vivo:** três casos sintéticos (CFM 2.336/2023 Art. 11, 2.314/2022 Art. 3º, 2.299/2021 Art. 2º), cada um com norma, artigo, evidência e ação recomendada, mais a barra de tokens.
 4. **O problema:** dor contada pelo fundador de uma HealthTech em pré-lançamento ou MVP, em três partes: incerteza regulatória invisível, time-to-market vs. conformidade e due diligence.
 5. **Como funciona:** quatro etapas (Firecrawl, catálogo de normas vigentes, Gemini com guardrails, laudo via Resend; Devin em integração).
-6. **Normas mapeadas**, **Negócio** (Service-as-a-Software), **Marcos M1–M5**, **Equipe** e **Fechamento**.
+6. **Normas mapeadas**, **Negócio** (Service-as-a-Software), **Equipe** e **Fechamento**.
 
 Bilíngue (PT-BR / EN): o seletor no topo troca todo o texto, os rótulos de acessibilidade, o título e a descrição da página.
 
@@ -40,9 +40,10 @@ Cada cartão em `index.html` (seção `#equipe`) tem comentários explicando o q
 
 ## 👥 Equipe
 
-- **Augusto Linhares** — PMO · Governança de dados, LGPD e produto · CBA/ROI · Pitch (médico e desenvolvedor)
-- **Mirella Batista Cruz** — Product Owner · Governança clínica (médica)
-- **Frederico Da Silva** — CTO · Governança tech (engenheiro de software)
+- **Augusto Linhares** — Product Owner e PMO (médico e desenvolvedor)
+- **Mirella Batista Cruz** — Clinical Lead (médica)
+- **Frederico Da Silva** — CTO (engenheiro de software)
+- **Rafael Leão** — Governança, riscos e ROI (médico)
 
 ## 🔒 Dados e licença
 

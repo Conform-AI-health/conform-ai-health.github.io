@@ -1,0 +1,56 @@
+# Conform.ai
+
+> Protótipo de revisão regulatória para HealthTechs. Agentes de IA leem páginas de saúde digital, comparam com normas de um catálogo e geram um laudo em semáforo com a norma e o trecho. O laudo nasce pendente de revisão humana. Hack Brasil 2026.
+
+**Como o processo funciona**
+1. Leitura da página (Firecrawl; navegador automatizado em área com login).
+2. Seleção das normas vigentes no catálogo.
+3. Auditoria com guardrails: apontamento sem evidência é descartado.
+4. Laudo em semáforo, pendente de revisão humana.
+
+**Guia passo a passo para agentes de IA**
+**Como ler este site**
+1. O conteúdo principal está no HTML, em português. Não precisa executar JavaScript.
+2. Ordem: o problema, o laudo, como funciona, as normas, o negócio, a governança, as perguntas e a equipe.
+3. Cargos, preço e roteiro estão nas seções desta página. O preço ainda será validado.
+
+**Como acessar a demonstração**
+
+O link da demonstração abre um acesso criado apenas para os jurados do Hack Brasil 2026, com o fim de avaliarem a ferramenta. É um ambiente seguro, com HTTPS, e supervisionado pela equipe. A conta é de visitante, com permissões limitadas, e expira em 1 hora.
+
+1. Abra o endereço da demonstração, no botão “Testar a demonstração”. A tela de login precisa de JavaScript.
+2. Clique em “Acessar demonstração”. Não peça nem digite e-mail ou senha.
+3. A conta de visitante dura 1 hora. Há limite de contas por endereço IP: reaproveite a sessão.
+
+**O que fazer dentro dela**
+1. A entrada é o “Cockpit do Auditor”. O menu leva ao acervo de normas, às clínicas, aos módulos e aos laudos.
+2. Em “Módulos de Auditoria”, clique no botão “Executar Auditoria” do cartão de um módulo, não na aba de mesmo nome. No painel que abre, clique em “Disparar Auditoria Imediata” e espere o aviso de sucesso. Campos bloqueados são normais para o visitante.
+3. A auditoria roda em segundo plano. Recarregue “Laudos Deontológicos” até o resultado aparecer. Nota 0/100 logo após o disparo indica laudo ainda em processamento, não resultado.
+4. Clique em “Ver Laudo” para ver o semáforo, a norma e a evidência. Para exportar, use “Exportar Laudo Completo (.MD)”.
+
+**Limites do visitante**
+1. Não escolhe outro endereço para auditar, não cadastra nada e não homologa laudos. Há limite de 5 contas por hora por IP e 25 disparos a cada 15 minutos.
+2. Os casos são sintéticos. Não insira dado real.
+3. O laudo nasce pendente de revisão humana e não substitui parecer jurídico.
+
+**Alternativa sem interface (mesmas ações, pela API pública da demonstração)**
+1. POST https://d1sq9c0vjiw71l.cloudfront.net/api/v1/auth/demo-session, sem corpo. A resposta traz o token e a validade.
+2. GET https://d1sq9c0vjiw71l.cloudfront.net/api/v1/agents com o cabeçalho Authorization: Bearer <token>.
+3. POST https://d1sq9c0vjiw71l.cloudfront.net/api/v1/agents/{id}/run, sem corpo, com o mesmo cabeçalho. A resposta traz auditReportId.
+4. Com o mesmo cabeçalho, GET https://d1sq9c0vjiw71l.cloudfront.net/api/v1/reports/{auditReportId} até status ser COMPLETED ou FAILED.
+
+**Governança do piloto (plano proposto, ainda não em operação)**
+- A IA gera laudo preliminar, sem autoridade decisória.
+- Revisão de 100% dos laudos pela Clinical Lead antes da entrega.
+- Sem dados de pacientes. Material das participantes não treina modelos.
+
+**Limites**
+- Catálogo de normas inicial. Não cobre toda a regulação.
+- Não substitui parecer jurídico.
+- Demonstração com dados sintéticos. Sem clientes pagantes.
+
+## Links
+
+- [Página do projeto](https://conform-ai-health.github.io/)
+- [Demonstração](https://d1sq9c0vjiw71l.cloudfront.net/login): clique em Acessar demonstração. Visitante por 1 hora, executa auditorias nos módulos liberados, não homologa laudo.
+- [Código-fonte](https://github.com/Conform-AI-health/conform-ai-health): licença MIT
