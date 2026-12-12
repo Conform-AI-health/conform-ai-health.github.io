@@ -334,7 +334,7 @@
           <li class="stair reveal"><h3 class="h-stair" data-i18n="step1Title">Primeiro, lemos a página.</h3><p data-i18n="step1Desc">O Firecrawl raspa o site e converte HTML e PDF em Markdown limpo, sem menus, scripts e estilos.</p></li>
           <li class="stair reveal"><h3 class="h-stair" data-i18n="step2Title">Depois, só normas vigentes.</h3><p data-i18n="step2Desc">Um índice leve, com vigência e tags, escolhe as resoluções que se aplicam ao produto.</p></li>
           <li class="stair reveal"><h3 class="h-stair" data-i18n="step3Title">Então, auditoria com guardrails.</h3><p data-i18n="step3Desc">Modelos de IA comparam a evidência com as normas selecionadas. Achado sem ancoragem na norma e no trecho é descartado.</p></li>
-          <li class="stair stair-last reveal"><h3 class="h-stair" data-i18n="step4Title">Por fim, o laudo.</h3><p data-i18n="step4Desc">O laudo em semáforo sai na tela, no mesmo fluxo. A correção por Pull Request com o Devin está em integração.</p></li>
+          <li class="stair stair-last reveal"><h3 class="h-stair" data-i18n="step4Title">Por fim, o laudo.</h3><p data-i18n="step4Desc">A IA entrega um laudo preliminar em semáforo, mas a decisão final passa por revisão humana. Os erros encontrados poderão ser corrigidos por Pull Request, com a integração do Devin.</p></li>
         </ol>
         <p class="how-outcome reveal" data-i18n="howOutcome">Converter a página de HTML para Markdown reduz o texto enviado ao modelo.</p>
       </div>
@@ -344,8 +344,12 @@
     <section id="normas" class="section norms">
       <div class="wrap">
         <p class="norms-sentence reveal">
-          <span class="norms-lead" data-i18n="normsLead">Normas do projeto:</span>
-          <span class="norm">Resolução CFM 2.336/2023</span>, <span class="norm">CFM 2.217/2018</span>, <span class="norm">CFM 2.314/2022</span>, <span class="norm">CFM 2.299/2021</span>, <span class="norm">CFM 1.821/2007</span>, <span class="norm">LGPD Art. 11</span>, <span class="norm">ANS RN 509/2022</span>, <span class="norm">ANVISA RDC 727/2022</span> e <span class="norm norm-revoked"><s>CFM 1.974/2011</s></span> <span class="norms-revoked-note" data-i18n="normsRevoked">(marcada como revogada no catálogo)</span>.
+          <span class="norms-lead" data-i18n="normsLead">No catálogo:</span>
+          <span class="norm">Resolução CFM 2.336/2023</span>, <span class="norm">LGPD Art. 11</span>, <span class="norm">ANS RN 509/2022</span>, <span class="norm">ANVISA RDC 727/2022</span> e <span class="norm norm-revoked"><s>CFM 1.974/2011</s></span> <span class="norms-revoked-note" data-i18n="normsRevoked">(marcada como revogada no catálogo)</span>.
+        </p>
+        <p class="norms-sentence reveal">
+          <span class="norms-lead" data-i18n="normsRefLead">Referências do projeto:</span>
+          <span class="norm">CFM 2.217/2018</span>, <span class="norm">CFM 2.314/2022</span>, <span class="norm">CFM 2.299/2021</span>, <span class="norm">CFM 1.821/2007</span>.
         </p>
         <p class="norms-note reveal" data-i18n="normsNote">Temas do projeto: publicidade, ética médica, telemedicina, prontuário, prescrição, dados sensíveis, planos de saúde e propaganda de medicamentos. A cobertura do catálogo ainda está em construção.</p>
       </div>
@@ -355,11 +359,11 @@
     <section id="negocio" class="section biz">
       <div class="wrap">
         <h2 class="biz-sentence reveal">
-          <span data-i18n="bizBefore">Economia de</span>
+          <span data-i18n="bizBefore">Economia estimada de</span>
           <span class="biz-figure" data-i18n="bizFigure">R$ 80–160 mil</span>
           <span data-i18n="bizAfter">por ano.</span>
         </h2>
-        <p class="biz-desc reveal" data-i18n="bizDesc">Estimativa da metodologia do projeto para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, com validação humana. Todo laudo nasce pendente de revisão, e uma auditoria e governança de IA próprias, criadas pela equipe, estruturam o fluxo. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês, valor a ser validado nas próximas etapas.</p>
+        <p class="biz-desc reveal" data-i18n="bizDesc">Hipótese do nosso projeto, ainda em validação, para uma HealthTech de pequeno ou médio porte. Service-as-a-Software, pela tese da Sequoia Capital: entregamos o trabalho regulatório pronto, com validação humana. Todo laudo nasce pendente de revisão, e uma auditoria e governança de IA próprias, criadas pela equipe, estruturam o fluxo. A economia vem de trocar o monitoramento manual (R$ 8 mil a R$ 15 mil por mês) por um pacote de R$ 490 a R$ 1.490 por mês, valor a ser validado nas próximas etapas.</p>
         <div class="biz-cols reveal">
           <div>
             <h3 class="biz-col-title" data-i18n="bizCol1Title">Para quem</h3>
@@ -400,7 +404,7 @@
           <div><dt data-i18n="govQ1">A IA não decide</dt><dd data-i18n="govA1">Ela gera um laudo preliminar. A conclusão é humana.</dd></div>
           <div><dt data-i18n="govQ2">Revisão de 100% dos laudos</dt><dd data-i18n="govA2">No piloto, a Clinical Lead revisa cada laudo antes da entrega à HealthTech.</dd></div>
           <div><dt data-i18n="govQ3">Dados protegidos</dt><dd data-i18n="govA3">Sem dados de pacientes. Material das participantes não treina modelos. Retenção de 90 dias.</dd></div>
-          <div><dt data-i18n="govQ4">Mudou, valida de novo</dt><dd data-i18n="govA4">Mudança em modelo, prompt ou catálogo suspende o piloto até nova validação em 16 casos sintéticos.</dd></div>
+          <div><dt data-i18n="govQ4">Mudou, valida de novo</dt><dd data-i18n="govA4">Mudança em modelo, prompt ou catálogo suspende o piloto até nova validação com casos sintéticos.</dd></div>
           <div><dt data-i18n="govQ5">Riscos e incidentes</dt><dd data-i18n="govA5">Registro central, reunião semanal e suspensão imediata por qualquer líder.</dd></div>
           <div><dt data-i18n="govQ6">Decisão conjunta</dt><dd data-i18n="govA6">A equipe decide em conjunto iniciar, continuar, expandir ou encerrar o piloto.</dd></div>
         </dl>
